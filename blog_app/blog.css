@@ -1,10 +1,10 @@
-/* Pink Theme Variables */
+
 :root {
-    --primary-color: #ec4899; /* Vibrant Pink for header and buttons */
-    --accent-color: #fbcfe8;  /* Soft Pink for hover highlights */
-    --text-color: #2d3748;    /* Dark Charcoal for readable text */
-    --bg-color: #fff1f2;      /* Ultra-light Rose tint for the page background */
-    --card-bg: #ffffff;       /* Pure White for clean content cards */
+    --primary-color: #ec4899; 
+    --accent-color: #fbcfe8;  
+    --text-color: #2d3748;    
+    --bg-color: #fff1f2;      
+    --card-bg: #ffffff;    
 }
 
 * {
@@ -20,7 +20,7 @@ body {
     line-height: 1.6;
 }
 
-/* Navbar */
+
 .navbar {
     background-color: var(--primary-color);
     color: white;
@@ -50,7 +50,7 @@ body {
     color: var(--accent-color);
 }
 
-/* Main Layout Grid */
+
 .container {
     max-width: 1200px;
     margin: 2rem auto;
@@ -60,16 +60,16 @@ body {
     gap: 30px;
 }
 
-/* Base Card Reset for Hyperlinks */
+
 .card-link {
     text-decoration: none;
-    color: inherit; /* Prevents text from turning blue */
+    color: inherit; 
     display: block;
     width: 100%;
     height: 100%;
 }
 
-/* Cards Shared Base with Interactive Animations */
+
 .featured-post, .blog-card {
     background: var(--card-bg);
     border-radius: 8px;
@@ -78,7 +78,7 @@ body {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     cursor: pointer;
 }
-/* Add this block right below it to fix the main card text padding */
+
 .featured-post .post-content {
     padding: 2rem;
     display: flex;
@@ -86,7 +86,7 @@ body {
     gap: 10px;
 }
 
-/* Lift cards and add a subtle pink glow on hover */
+
 .featured-post:hover, .blog-card:hover {
     transform: translateY(-3px);
     box-shadow: 0 10px 20px rgba(236, 72, 153, 0.15);
@@ -175,7 +175,7 @@ body {
     font-size: 0.9rem;
 }
 
-/* Form Styling */
+
 .newsletter input {
     width: 100%;
     padding: 0.6rem;
@@ -293,7 +293,7 @@ body {
         grid-template-columns: 1fr;
     }
 }
-/* Admin Delete Button Styles */
+
 .delete-gossip-btn {
     margin-top: 1rem;
     background: #fff1f2;
@@ -315,7 +315,7 @@ body {
 }
 
 
-/* Footer */
+
 footer {
     text-align: center;
     padding: 2rem;
@@ -324,7 +324,7 @@ footer {
     margin-top: 4rem;
 }
 
-/* Responsive Design for Mobile Devices */
+
 @media (max-width: 768px) {
     .container {
         grid-template-columns: 1fr;

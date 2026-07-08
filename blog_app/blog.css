@@ -1,0 +1,341 @@
+/* Pink Theme Variables */
+:root {
+    --primary-color: #ec4899; /* Vibrant Pink for header and buttons */
+    --accent-color: #fbcfe8;  /* Soft Pink for hover highlights */
+    --text-color: #2d3748;    /* Dark Charcoal for readable text */
+    --bg-color: #fff1f2;      /* Ultra-light Rose tint for the page background */
+    --card-bg: #ffffff;       /* Pure White for clean content cards */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar nav a:hover {
+    color: var(--accent-color);
+}
+
+/* Main Layout Grid */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: 30px;
+}
+
+/* Base Card Reset for Hyperlinks */
+.card-link {
+    text-decoration: none;
+    color: inherit; /* Prevents text from turning blue */
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Cards Shared Base with Interactive Animations */
+.featured-post, .blog-card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+/* Add this block right below it to fix the main card text padding */
+.featured-post .post-content {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Lift cards and add a subtle pink glow on hover */
+.featured-post:hover, .blog-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(236, 72, 153, 0.15);
+}
+
+.featured-post {
+    margin-bottom: 2rem;
+}
+
+.post-content, .card-content {
+    padding: 1.5rem;
+}
+
+
+.post-image {
+    width: 100%;         
+    height: 300px;           
+    object-fit: cover;       
+    object-position: center 20%; 
+    display: block;
+}
+
+
+.category-tag {
+    background: #fce7f3; 
+    color: #db2777;      
+    padding: 0.25rem 0.6rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.category-tag.sports { background: #f0fff4; color: #38a169; } /* Fresh Green */
+.category-tag.arts { background: #faf5ff; color: #805ad5; }   /* Soft Purple */
+
+.post-meta {
+    font-size: 0.85rem;
+    color: #718096;
+    margin: 0.5rem 0 1rem 0;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+.card-image-file {
+    width: 100%;
+    height: 180px;      
+    object-fit: cover; 
+    display: block;
+}
+
+.sidebar-box {
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 1.5rem;
+}
+
+.sidebar-box h3 {
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.events-list {
+    list-style: none;
+}
+
+.events-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #edf2f7;
+    font-size: 0.9rem;
+}
+
+/* Form Styling */
+.newsletter input {
+    width: 100%;
+    padding: 0.6rem;
+    margin: 1rem 0 0.5rem 0;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+}
+
+.btn {
+    width: 100%;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.6rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: #be185d; 
+}
+
+.gossip-box {
+    border: 2px dashed #f472b6; 
+    background: #fff5f7;        
+}
+
+.gossip-box h3 {
+    color: #db2777;             
+    border-bottom-color: #db2777;
+}
+
+.gossip-box textarea {
+    width: 100%;
+    margin: 1rem 0 0.5rem 0;
+    padding: 0.75rem;
+    border: 1px solid #fbcfe8;
+    border-radius: 6px;
+    font-family: inherit;
+    resize: none;               
+}
+
+.gossip-box textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.15);
+}
+
+.gossip-btn {
+    background: #db2777;        
+}
+
+.gossip-btn:hover {
+    background: #be185d;
+}
+
+
+.gossip-board-section {
+    margin-top: 3rem;
+    border-top: 2px dashed #fbcfe8;
+    padding-top: 2rem;
+}
+
+.gossip-board-section h2 {
+    color: #db2777;
+    margin-bottom: 1.5rem;
+}
+
+.gossip-wall {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+}
+
+
+.gossip-sticky-card {
+    background: #fff1f2; 
+    border-left: 5px solid #ec4899; 
+    border-radius: 6px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 6px rgba(236,72,153,0.05);
+    word-wrap: break-word; 
+
+.sticky-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #db2777;
+    margin-bottom: 0.5rem;
+}
+
+.sticky-header small {
+    color: #a0aec0;
+}
+
+.sticky-text {
+    font-style: italic;
+    color: #4a5568;
+    line-height: 1.4;
+}
+
+.no-gossip {
+    grid-column: span 2;
+    text-align: center;
+    color: #718096;
+    padding: 2rem 0;
+}
+
+
+@media (max-width: 600px) {
+    .gossip-wall {
+        grid-template-columns: 1fr;
+    }
+}
+/* Admin Delete Button Styles */
+.delete-gossip-btn {
+    margin-top: 1rem;
+    background: #fff1f2;
+    color: #e11d48;
+    border: 1px solid #fecdd3;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.2s ease;
+}
+
+.delete-gossip-btn:hover {
+    background: #e11d48;
+    color: white;
+    border-color: #e11d48;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: var(--primary-color);
+    color: white;
+    margin-top: 4rem;
+}
+
+/* Responsive Design for Mobile Devices */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+}

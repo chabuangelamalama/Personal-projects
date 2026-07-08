@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chix Campus Blog</title>
+    <link rel="stylesheet" href="blog.css?v=1.1">
+</head>
+<body>
+
+    
+    <header class="navbar">
+        <div class="logo">🏫 CampusNews</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Academics</a>
+            <a href="#">Gossip</a>
+            <a href="#">Events</a>
+        </nav>
+    </header>
+
+    
+    <main class="container">
+        
+      
+        <section class="main-content">
+            
+            
+            <article class="featured-post">
+                <a href="#" class="card-link">
+                    <img src="images/1.jpg" alt="Annual school trip group photo" class="post-image">
+                    <div class="post-content">
+                        <span class="category-tag">Announcement</span>
+                        <h2>Annual School Trip Announced!</h2>
+                        <p class="post-meta">Posted on July, 2026 </p>
+                        <p>Our students shall partake in a lot of educational trips to allow them to see firsthand how the real world works...</p>
+                        <span class="read-more">Read Full Story →</span>
+                    </div>
+                </a>
+            </article> 
+
+           
+            <div class="blog-grid">
+                
+            
+                <article class="blog-card">
+                    <a href="#" class="card-link">
+                        <img src="images/3.jpeg" alt="Students playing table tennis" class="card-image-file">
+                        <div class="card-content">
+                            <span class="category-tag sports">Sports</span>
+                            <h3>Table Tennis</h3>
+                            <p class="post-meta">8 July, 2026</p>
+                            <p>In preparation for the Table Tennis, students are thrilled for the event.</p>
+                        </div>
+                    </a>
+                </article>
+
+               
+                <article class="blog-card">
+                    <a href="#" class="card-link">
+                        <img src="images/2.jpg" alt="Students celebrating culture day" class="card-image-file">
+                        <div class="card-content">
+                            <span class="category-tag arts">Arts</span>
+                            <h3>Culture day was on Friday last.</h3>
+                            <p class="post-meta">July, 2026</p>
+                            <p>Students got a chance to share with everyone a part of their cultures and had fun</p>
+                        </div>
+                    </a>
+                </article>
+
+            </div> 
+
+            <div class="gossip-board-section">
+                <h2>☕ The Anonymous Gossip Wall</h2>
+                <div id="gossipWall" class="gossip-wall">
+                   
+                </div>
+            </div>
+
+        </section>
+
+        
+        <aside class="sidebar">
+            <div class="sidebar-box">
+                <h3>Upcoming Events</h3>
+                <ul class="events-list">
+                    <li><strong>July</strong> Presentations</li>
+                    <li><strong>July</strong> More Trips</li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-box newsletter">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to get weekly campus news delivered to your inbox.</p>
+                <input type="email" placeholder="Enter your email...">
+                <button class="btn">Subscribe</button>
+            </div>
+
+            <div class="sidebar-box gossip-box">
+                <h3>🤫 Spill the Tea</h3>
+                <p>Got some campus gossip? Send it in completely anonymously. No names, no tracking.</p>
+                <form id="gossipForm">
+                    <textarea id="gossipText" rows="4" placeholder="Type your anonymous tip here..." required></textarea>
+                    <button type="submit" class="btn gossip-btn">Submit Anonymously ☕</button>
+                </form>
+            </div>
+
+        </aside>
+
+    </main>
+
+   
+    <footer>
+        <p>&copy; 2026 Campus News Blog. All rights reserved.</p>
+    </footer>
+
+   
+    <script src="blog.js"></script>
+
+</body>
+</html>
